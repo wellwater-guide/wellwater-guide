@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Well Water Smells Like Rotten Eggs: Causes and Fixes — Wellwater Guide</title>
+<meta name="description" content="The rotten-egg smell is hydrogen sulfide or something imitating it. This guide goes past diagnosis into the fixes themselves: anode-rod replacement and heater disinfection, shock chlorination of the well step by step, keeping an oxidation system working after install day, and the drain and softener look-alikes — in the order to try them.">
+<style>
+  :root { --ink:#1c2b2a; --muted:#5a6b68; --accent:#0e6e6b; --bg:#f7f5f0; --card:#ffffff; --line:#ddd8cc; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:Georgia,'Times New Roman',serif; color:var(--ink); background:var(--bg); line-height:1.7; }
+  header.site { background:var(--card); border-bottom:1px solid var(--line); }
+  .wrap { max-width:860px; margin:0 auto; padding:0 20px; }
+  header.site .wrap { display:flex; justify-content:space-between; align-items:baseline; padding-top:18px; padding-bottom:18px; }
+  .brand { font-size:1.4rem; font-weight:bold; color:var(--accent); text-decoration:none; letter-spacing:.02em; }
+  nav a { color:var(--ink); text-decoration:none; margin-left:18px; font-size:.95rem; }
+  nav a:hover { text-decoration:underline; }
+  main { padding:36px 0 56px; }
+  h1 { font-size:1.9rem; line-height:1.3; margin:.2em 0 .4em; }
+  h2 { font-size:1.3rem; margin:1.8em 0 .5em; color:var(--accent); }
+  h3 { font-size:1.08rem; margin:1.3em 0 .3em; }
+  p.lede { font-size:1.1rem; color:var(--muted); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:18px 24px; margin:20px 0; }
+  .steps { counter-reset:step; list-style:none; padding:0; }
+  .steps li { counter-increment:step; padding:10px 0 10px 44px; position:relative; border-bottom:1px dashed var(--line); }
+  .steps li:last-child { border-bottom:none; }
+  .steps li::before { content:counter(step); position:absolute; left:0; top:8px; width:30px; height:30px; border-radius:50%; background:var(--accent); color:#fff; text-align:center; line-height:30px; font-family:Arial,sans-serif; font-size:.9rem; }
+  table { border-collapse:collapse; width:100%; margin:14px 0; font-size:.94rem; }
+  th, td { border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; }
+  th { background:#eef3f1; }
+  .note { font-size:.88rem; color:var(--muted); }
+  .placeholder { background:#fff6dd; border:1px dashed #c9a227; border-radius:6px; padding:10px 14px; font-size:.9rem; }
+  footer.site { border-top:1px solid var(--line); background:var(--card); padding:22px 0; font-size:.88rem; color:var(--muted); }
+  footer.site a { color:var(--muted); }
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html">Wellwater Guide</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="article-1.html">Guides</a>
+      <a href="about.html">About &amp; Disclosure</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <p class="note"><a href="index.html">Home</a> › Guides</p>
+    <h1>Well Water Smells Like Rotten Eggs: Causes and Fixes</h1>
+    <p class="lede">Our <a href="article-2.html">iron and sulfur guide</a> covers the diagnosis: the hot/cold test that separates a water-heater problem from a well problem, and the treatment families matched to each cause. This guide is the other half — the fixes themselves, in working detail. What to actually do to a water heater, how a shock chlorination is run from first calculation to final retest, why oxidation systems that worked in month one smell again in month six, and the two look-alike sources (a drain, a softener) that send people shopping for equipment they never needed. Work through it in the order presented: each stage is cheaper than the next, and each one, if it solves the problem, tells you the expensive stages were never the issue.</p>
+
+    <h2>Stage 0: Confirm where the smell lives (five minutes)</h2>
+    <p>Everything below depends on one observation, so make it cleanly. Run the <strong>cold</strong> water at a tap for two minutes, fill a glass, walk away from the sink, and smell the glass. Then do the same with <strong>hot</strong> water. Then — the step people skip — fill a glass, carry it to another room, and smell again. Three outcomes, three different articles' worth of plumbing:</p>
+    <table>
+      <tr><th>Pattern</th><th>Source</th><th>Go to</th></tr>
+      <tr><td>Smell in hot water only</td><td>The water heater — sulfate-reducing bacteria (SRB) living in the tank, feeding on the anode rod</td><td>Stage 1</td></tr>
+      <tr><td>Smell in cold water too, at every tap</td><td>The well or the treatment train — dissolved H<sub>2</sub>S in the source water, or bacteria established in equipment</td><td>Stages 2 and 3</td></tr>
+      <tr><td>Smell at one sink, but the glass smells clean in another room</td><td>The drain, not the water — bacterial film in the drain and overflow channel, wafting up as water displaces air</td><td>Stage 4</td></tr>
+      <tr><td>Smell in cold water at some taps, worst after the house sits unused</td><td>Stagnant sections — a little-used bathroom, a long dead-end run, or the softener</td><td>Stage 4</td></tr>
+    </table>
+    <p class="note">If you have a lab number for hydrogen sulfide, use it — the nose detects H<sub>2</sub>S at very low levels and cannot grade it. If you don't, the sampling notes in our <a href="article-7.html">sampling guide</a> explain why H<sub>2</sub>S needs its own preserved bottle and a fast trip to the lab.</p>
+
+    <h2>Stage 1: The water heater — the most common fix in this entire category</h2>
+    <p>When the smell is hot-only, the chemistry is usually this: SRB in the tank convert sulfate in the water to H<sub>2</sub>S, and a standard <strong>magnesium anode rod</strong> makes their life easier — the rod's protective action supplies hydrogen the bacteria use, and a warm, dark tank is the habitat they would have chosen. The fixes attack the habitat, the food supply, and the bacteria themselves. Any one may be enough; they are listed in the order a plumber would try them.</p>
+    <h3>1a. Replace a magnesium anode with an aluminum/zinc alloy rod</h3>
+    <ol class="steps">
+      <li><strong>Identify what you have.</strong> The anode is the long rod screwed into the top of the tank (its hex head is visible on top of most heaters). If the heater's documentation doesn't say what the rod is made of, assume magnesium — it is the common default. Aluminum/zinc alloy rods are the standard replacement when odor is the complaint; the zinc fraction is there specifically because it discourages the bacteria.</li>
+      <li><strong>Respect the job's real difficulty.</strong> The rod is as long as the tank is tall, ceiling clearance is often short, and the hex head is usually very tight. Flexible/segmented rods exist for low-clearance installs. This is the step where "call a plumber" is a legitimate answer rather than a defeat — a cross-threaded or snapped rod costs more than the visit.</li>
+      <li><strong>Flush the tank while you're in there.</strong> Drain several gallons from the tank's drain valve until the water runs clear — sediment at the bottom is bacterial real estate and also shortens the tank's life. If the drained water itself is the worst-smelling water in the house, you have confirmed the diagnosis in the act of fixing it.</li>
+      <li><strong>Give it days, not hours.</strong> Judge the result over several days of normal use. Residual odor in the hot-water lines clears with use; a smell that is unchanged after a week of showers was never only the rod.</li>
+    </ol>
+    <h3>1b. Heat and flush: killing the colony in place</h3>
+    <p>If a rod swap is impractical, or the smell persists, the other heater-side attack is thermal. Raising the water temperature high enough, long enough, kills SRB in the tank. It is effective and it is the step in this guide with the sharpest safety edge, so it gets its own warnings:</p>
+    <ul>
+      <li><strong>Scalding is a real risk.</strong> Water hot enough to disinfect a tank will scald skin in seconds. While the thermostat is turned up, every tap in the house is a hazard — this is a procedure for a household that can be warned, not one with unsupervised small children that day.</li>
+      <li><strong>Follow the heater manufacturer's procedure</strong> for your model (many publish an odor-treatment procedure), hold the elevated temperature for the period it specifies, then run each hot tap until the smell of the discharged water fades, and <strong>set the thermostat back down</strong> when you are done.</li>
+      <li><strong>Know the trade-off you are not taking.</strong> Permanently storing water hotter is sometimes suggested as prevention. We don't recommend deciding that from an article: sustained high storage temperatures raise scald risk and energy use, and the correct storage-temperature balance (including Legionella considerations, which cut the other way) is a judgment for your situation and your plumber, not a default.</li>
+    </ul>
+    <p class="note">A powered (impressed-current) anode is the third option: it protects the tank electrically and provides no food for SRB at all. It costs more than a rod and needs an outlet near the heater. We list it because for repeat-offender tanks it ends the cycle — rod, smell, rod, smell — rather than because any particular unit is recommended here.</p>
+
+    <h2>Stage 2: Shock chlorination — disinfecting the well itself</h2>
+    <p>When the smell is in the cold water everywhere, bacteria are established in the well, the pressure tank, or the plumbing — or the source water carries dissolved H<sub>2</sub>S directly (Stage 3). Shock chlorination answers the bacterial half of that, and it is a diagnostic as much as a treatment: if a properly run chlorination gives you months of clean water, the problem was a colony; if the smell returns in days, the gas is coming in with the water and no amount of disinfecting the plumbing will hold it back.</p>
+    <p>State health departments and university extension services publish shock-chlorination procedures with dosage tables for their regions; <strong>use your state or extension procedure as the controlling document</strong> — it will specify the chlorine concentration for your well depth and diameter. What follows is the shape of the procedure and the points where it commonly goes wrong.</p>
+    <ol class="steps">
+      <li><strong>Prepare the house.</strong> Bypass or protect equipment the procedure says to protect (some procedures bypass the softener and filters so chlorine reaches the plumbing; others protect delicate media from strong chlorine — follow the controlling document, because both instructions exist and they are about different systems). Plan to be without water use for the contact period, typically overnight.</li>
+      <li><strong>Use the right chlorine.</strong> Plain, unscented household bleach or the chlorine product your procedure specifies — never scented or additive products, and never mix chlorine with any other chemical, especially acids or ammonia.</li>
+      <li><strong>Get the chlorine everywhere the water goes.</strong> The procedure introduces chlorine into the well and then circulates it: run water at each tap — hot and cold, indoor and outdoor — until you smell chlorine, then close it. The taps are how you prove distribution; a chlorinated well with unchlorinated plumbing is half a job.</li>
+      <li><strong>Let it stand.</strong> The contact period in published procedures is typically on the order of 12–24 hours. Use no water, or as little as possible, during it.</li>
+      <li><strong>Flush it out — outside first.</strong> Discharge the chlorinated water through an outdoor tap, away from plants, septic-sensitive areas, and surface water, until the chlorine smell is gone, then flush the indoor lines. Strong chlorine into a septic system in bulk is its own problem; the controlling document will say how to handle it.</li>
+      <li><strong>Retest, at the right time.</strong> Any bacteria test taken while chlorine remains will read clean whether or not the well is. Wait until all chlorine has been gone for several days before sampling (many guidance documents suggest about a week), then test — collected the way our <a href="article-7.html">sampling guide</a> describes, including sampling near the wellhead if the question is whether the well itself is clear.</li>
+    </ol>
+    <p class="note">Safety, plainly: a well cap and a well pit are not places to improvise. If your wellhead is in a pit or confined space, or the cap assembly is not something you can open and reseal with confidence, this stage is professional work. Strong H<sub>2</sub>S odor in a confined below-grade space is a hazard in its own right, as noted in our <a href="article-2.html">iron and sulfur guide</a> — ventilate, and do not enter alone.</p>
+
+    <h2>Stage 3: When the gas comes in with the water — keeping oxidation working</h2>
+    <p>If chlorination buys days rather than months, your water carries dissolved H<sub>2</sub>S from the aquifer, and the answer is continuous treatment — the oxidation and catalytic-carbon families from our <a href="article-2.html">diagnosis guide</a>. Those systems are usually chosen with a dealer; what an article can usefully give you is the part the brochure leaves out: <strong>why they stop working, because "it smelled again in month six" is a maintenance story far more often than a wrong-equipment story.</strong></p>
+    <table>
+      <tr><th>System</th><th>How it fails quietly</th><th>The maintenance that prevents it</th></tr>
+      <tr><td>Air-injection oxidation (AIO)</td><td>The air charge is the treatment. As the air pocket in the tank depletes or the check valve or injector fouls (often with the very iron the system is removing), oxidation weakens and H<sub>2</sub>S breaks through — worst at high flow, when contact time is shortest.</td><td>Verify the system is drawing air on schedule, keep the injector/venturi clean per the manual, and confirm the backwash is actually happening at the set interval and duration — a backwash that never runs lets the bed cement with oxidized solids.</td></tr>
+      <tr><td>Chemical injection (chlorine or peroxide) + filtration</td><td>An empty solution tank, a clogged injection point, or a peristaltic tube past its life all produce the same symptom: untreated water, no alarm. Chlorine systems additionally depend on adequate contact time before the filter.</td><td>The solution tank is a consumable you must look at — put it on a calendar, not on memory. Replace pump tubes on schedule, and check residual at a treated tap the way the installer showed you; no residual, no oxidation.</td></tr>
+      <tr><td>Catalytic carbon</td><td>The media's catalytic surface exhausts and fouls — faster when it is also carrying iron or sediment load it was never sized for. Breakthrough begins at peak flow and becomes constant.</td><td>Backwash on schedule, protect it with sediment filtration upstream where the design calls for it, and treat media life as a rating to verify with your nose at the worst tap — the first faint return of odor at high flow is the media telling you it is nearly done.</td></tr>
+      <tr><td>Small cartridge carbon filters (the wrong tool)</td><td>A taste-and-odor cartridge asked to remove a continuous H<sub>2</sub>S load exhausts in days to weeks. This is the single most common wasted purchase in this category.</td><td>There is no maintenance fix; the mechanism is undersized for the job. Cartridges polish traces; they do not treat a source. If this is what you have, Stage 3's real answer is a properly sized system from the rows above.</td></tr>
+    </table>
+    <p>And the sizing note that ties this stage back to this site's whole method: oxidation capacity is rated against a flow and a concentration. A system sized from a guessed H<sub>2</sub>S level, or chosen without one, is the usual root cause when a correctly maintained system still underperforms. The number comes first — see <a href="article-1.html">the 8 numbers</a> — and a treated-water sample after installation is how you prove the arithmetic was right.</p>
+
+    <h2>Stage 4: The look-alikes — drain, softener, and stagnation</h2>
+    <h3>The drain</h3>
+    <p>If the glass smells clean away from the sink, your water is innocent. The smell is bacterial film in the drain, the overflow channel, or a partially clogged trap, pushed up into your face by the air the running water displaces. The fix is cleaning, not treatment: scrub the drain opening and stopper, flush the overflow channel, and clean or replace a foul trap. A water article sending you to scrub a drain is anticlimactic, and it is also the correct ending for a large share of "my water smells" reports that involve exactly one bathroom sink.</p>
+    <h3>The softener</h3>
+    <p>A softener's resin bed and brine tank can host SRB, particularly in warm installations and houses with low water use — and because the softener sits in the cold-water path, it produces the "cold water smells too" pattern that points people at the well. The tell is comparison: sample or smell at a tap the softener doesn't serve (an outside tap or a bypassed line) versus one it does. The fix is the softener manufacturer's sanitization procedure for the resin bed, run exactly as written, plus brine-tank cleaning — not a stronger well treatment.</p>
+    <h3>Stagnation</h3>
+    <p>Guest bathrooms, seasonal wings, and any run of pipe that sits full and still for days grow their own odor, which the first flush delivers concentrated. If the smell clears after a minute of running and returns only after disuse, flush the line, use the fixture, and consider whether a dead-end run should be shortened — a plumbing answer again, not a treatment purchase.</p>
+
+    <div class="placeholder">
+      <strong>PLACEHOLDER — to be completed after verification:</strong> specific product recommendations for this guide (anode rods, powered anodes, oxidation systems), with affiliate links. Nothing here may state a price, lifespan, or removal claim until checked against the manufacturer's own current pages.
+    </div>
+
+    <div class="card">
+      <h2 style="margin-top:0">The short version</h2>
+      <p>Locate the smell before you treat it. Hot only: it's the heater — swap a magnesium anode for aluminum/zinc, flush the sediment, use heat to disinfect if needed, and mind the scald risk. Everywhere, cold included: shock-chlorinate the well by your state or extension procedure, flush it out properly, and retest only after the chlorine is long gone — how long the fix lasts tells you whether bacteria were the disease or a symptom. If the gas rides in with the water, continuous oxidation is the answer, and its failures are almost always maintenance: an air charge nobody checked, a solution tank nobody looked at, a backwash that never ran. And if the glass smells fine in the next room, put the credit card away and clean the drain.</p>
+      <p class="note">This article is educational information, not professional advice. Chlorination dosages, heater procedures, and disinfection requirements vary by equipment and jurisdiction; the documents named in each stage — your state or extension chlorination procedure, the heater and softener manufacturers' instructions — take precedence over this general guide. See <a href="about.html">About &amp; Disclosure</a>.</p>
+    </div>
+
+    <p class="note">Previous in this series: <a href="article-8.html">PFAS in Well Water: Testing and Treatment Options</a>. Background diagnosis: <a href="article-2.html">Iron and Sulfur in Well Water: Causes, Diagnosis, and How to Choose a Fix</a>. Start of the series: <a href="article-1.html">How to Read a Well Water Lab Report</a>. Back to the <a href="index.html">Wellwater Guide home page</a>.</p>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p>© Wellwater Guide. Independent guidance for private-well owners. Information on this site is educational and is not a substitute for a certified water test or professional advice. See <a href="about.html">About &amp; Disclosure</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

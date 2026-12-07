@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PFAS in Well Water: Testing and Treatment Options — Wellwater Guide</title>
+<meta name="description" content="PFAS are not on a standard well-water panel and your nose can't detect them. What the EPA's 2024 drinking-water standards do and don't do for private wells, how PFAS testing actually works (and why sampling is unusually fussy), and the three treatment families — carbon, anion exchange, and reverse osmosis — explained by mechanism, not by product claims.">
+<style>
+  :root { --ink:#1c2b2a; --muted:#5a6b68; --accent:#0e6e6b; --bg:#f7f5f0; --card:#ffffff; --line:#ddd8cc; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:Georgia,'Times New Roman',serif; color:var(--ink); background:var(--bg); line-height:1.7; }
+  header.site { background:var(--card); border-bottom:1px solid var(--line); }
+  .wrap { max-width:860px; margin:0 auto; padding:0 20px; }
+  header.site .wrap { display:flex; justify-content:space-between; align-items:baseline; padding-top:18px; padding-bottom:18px; }
+  .brand { font-size:1.4rem; font-weight:bold; color:var(--accent); text-decoration:none; letter-spacing:.02em; }
+  nav a { color:var(--ink); text-decoration:none; margin-left:18px; font-size:.95rem; }
+  nav a:hover { text-decoration:underline; }
+  main { padding:36px 0 56px; }
+  h1 { font-size:1.9rem; line-height:1.3; margin:.2em 0 .4em; }
+  h2 { font-size:1.3rem; margin:1.8em 0 .5em; color:var(--accent); }
+  h3 { font-size:1.08rem; margin:1.3em 0 .3em; }
+  p.lede { font-size:1.1rem; color:var(--muted); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:18px 24px; margin:20px 0; }
+  .steps { counter-reset:step; list-style:none; padding:0; }
+  .steps li { counter-increment:step; padding:10px 0 10px 44px; position:relative; border-bottom:1px dashed var(--line); }
+  .steps li:last-child { border-bottom:none; }
+  .steps li::before { content:counter(step); position:absolute; left:0; top:8px; width:30px; height:30px; border-radius:50%; background:var(--accent); color:#fff; text-align:center; line-height:30px; font-family:Arial,sans-serif; font-size:.9rem; }
+  table { border-collapse:collapse; width:100%; margin:14px 0; font-size:.94rem; }
+  th, td { border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; }
+  th { background:#eef3f1; }
+  .note { font-size:.88rem; color:var(--muted); }
+  .placeholder { background:#fff6dd; border:1px dashed #c9a227; border-radius:6px; padding:10px 14px; font-size:.9rem; }
+  footer.site { border-top:1px solid var(--line); background:var(--card); padding:22px 0; font-size:.88rem; color:var(--muted); }
+  footer.site a { color:var(--muted); }
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html">Wellwater Guide</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="article-1.html">Guides</a>
+      <a href="about.html">About &amp; Disclosure</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <p class="note"><a href="index.html">Home</a> › Guides</p>
+    <h1>PFAS in Well Water: Testing and Treatment Options</h1>
+    <p class="lede">Every other guide on this site starts with a symptom — a stain, a smell, a scale crust. PFAS gives you none. Per- and polyfluoroalkyl substances are invisible, tasteless at the levels usually found, and absent from the standard lab panel described in our <a href="article-1.html">guide to reading a lab report</a>. If you want to know whether they are in your well, you have to go looking for them on purpose. This guide covers the three questions that follow: whether your situation calls for a test, how a PFAS test actually works, and — if the result comes back with numbers on it — how the treatment options work, explained by mechanism rather than by product claims.</p>
+
+    <h2>What PFAS are, briefly</h2>
+    <p>PFAS are a large family of manufactured chemicals built around carbon–fluorine bonds that barely break down in the environment — hence the shorthand "forever chemicals." They have been used since the mid-20th century in nonstick coatings, stain- and water-resistant fabrics, food packaging, and aqueous film-forming foam (AFFF) used to fight fuel fires. Two members of the family, PFOA and PFOS, are the most studied and the most commonly looked for in drinking water. The US EPA associates long-term exposure to certain PFAS with health effects including increased cholesterol, immune and developmental effects, and increased risk of some cancers; the agency's health information is the reference point here, and it is updated as the research develops.</p>
+    <p>For a well owner, the practical question is not what PFAS are in the abstract but whether your aquifer is plausibly affected. The known source patterns are:</p>
+    <ul>
+      <li><strong>Firefighting foam use</strong> — military bases, airports, fire-training areas, and some industrial fire incidents.</li>
+      <li><strong>Industry</strong> — current or former chemical, plastics, plating, textile, and paper-coating facilities.</li>
+      <li><strong>Waste handling</strong> — landfills and sites where biosolids (treated sewage sludge) were applied to land.</li>
+      <li><strong>Your state may already know.</strong> Many state environmental and health departments have tested public systems and some private wells near known sites, and some offer testing programs for well owners near identified contamination. Checking your state program is free and comes before paying for anything.</li>
+    </ul>
+    <p>Distance matters, but groundwater does not respect property lines, and "no known source nearby" lowers the probability rather than eliminating it. That is the honest shape of the risk: unevenly distributed, invisible, and only resolvable by a test.</p>
+
+    <h2>The EPA standards — and the part that matters for private wells</h2>
+    <p>In April 2024 the EPA finalized the first national drinking-water regulation for PFAS, setting legally enforceable Maximum Contaminant Levels (MCLs) for six of them:</p>
+    <table>
+      <tr><th>PFAS</th><th>MCL (enforceable level)</th><th>Notes</th></tr>
+      <tr><td>PFOA</td><td>4.0 parts per trillion (ppt)</td><td>Individual limit; the health-based goal (MCLG) is zero</td></tr>
+      <tr><td>PFOS</td><td>4.0 parts per trillion (ppt)</td><td>Individual limit; the health-based goal (MCLG) is zero</td></tr>
+      <tr><td>PFHxS</td><td>10 ppt</td><td>Individual limit, and also part of the mixture hazard index below</td></tr>
+      <tr><td>PFNA</td><td>10 ppt</td><td>Individual limit, and also part of the hazard index</td></tr>
+      <tr><td>HFPO-DA (GenX chemicals)</td><td>10 ppt</td><td>Individual limit, and also part of the hazard index</td></tr>
+      <tr><td>Mixtures of PFHxS, PFNA, HFPO-DA, and PFBS</td><td>Hazard index of 1</td><td>A combined limit: the sum of each compound's level relative to its health-based value must stay at or below 1</td></tr>
+    </table>
+    <p>Now the part that decides what this means for you: <strong>these standards apply to public water systems. Private wells are not regulated under the Safe Drinking Water Act, and no rule requires you to test or treat.</strong> For a well owner, the MCLs function as reference points — the levels the federal government has set as enforceable for everyone else's water, against which you can compare your own result. Regulation in this area has continued to evolve since 2024, including announcements about compliance timelines and reconsideration of some compounds, so treat the table as the reference frame and check the EPA's current PFAS pages for the latest status before acting on a borderline result.</p>
+    <p>One more scale check, because the unit confuses everyone: parts per trillion. A result of 4 ppt PFOA is four parts in a trillion parts of water — which is why the testing below is laboratory work of a different order than a hardness titration, and why the numbers on a PFAS report are not comparable to anything else in this series.</p>
+
+    <h2>Testing: why PFAS is its own procedure</h2>
+    <p>You cannot add PFAS to a standard panel as an afterthought, and the home kits and strips covered in our <a href="article-5.html">home-kit vs lab comparison</a> cannot measure at parts-per-trillion levels at all. A PFAS result comes from a certified laboratory running a dedicated method (EPA Methods 533 and 537.1 are the drinking-water methods), and the sampling discipline is stricter than for any other test in this series, for a simple reason: PFAS are in so many everyday materials that the sampling itself can contaminate the sample.</p>
+    <ol class="steps">
+      <li><strong>Use a lab certified for PFAS in drinking water.</strong> State certification lists and state PFAS programs are the reliable route to one. Ask which method the lab runs and which compounds its panel reports — panels vary, and "PFAS test" without a compound list is an incomplete description of what you bought.</li>
+      <li><strong>Use only the lab's kit, exactly as supplied.</strong> PFAS sample bottles are specific plastics chosen because they do not contribute the analytes. Substituting any container of your own invalidates the exercise — the same rule as the bacteria bottle in our <a href="article-7.html">sampling guide</a>, enforced harder.</li>
+      <li><strong>Follow the lab's clothing and materials restrictions.</strong> PFAS sampling protocols commonly restrict things like water- or stain-resistant clothing, certain cosmetics and sunscreens, fast-food packaging near the sampling point, and PTFE (Teflon) materials and tubing. The lab's instruction sheet will list them; this is the test where reading it twice is normal.</li>
+      <li><strong>Mind the blanks.</strong> PFAS kits often include field blanks — bottles of lab-provided clean water that you handle alongside the real sample. They exist to prove your technique didn't add anything. If the kit includes them, they are not optional extras.</li>
+      <li><strong>Sample raw water for the source question.</strong> As with every test in this series, decide whether you are characterizing the well (raw, before treatment) or the water you drink (after treatment) — and if you already have treatment installed and want to know whether it is doing anything for PFAS, the meaningful comparison is a raw and a treated sample taken the same day.</li>
+    </ol>
+    <p>On cost, we will be deliberately non-specific: a PFAS analysis is a specialized, low-volume laboratory method and is priced accordingly — expect it to cost substantially more than the routine panels in our <a href="article-6.html">testing cost guide</a>, and check whether your state offers no-cost or reduced-cost testing near known sites before paying privately.</p>
+
+    <div class="placeholder">
+      <strong>PLACEHOLDER — to be completed after verification:</strong> specific PFAS testing providers and state program links, with prices. Nothing here may state a lab's price, panel size, or turnaround until checked against the provider's own current pages.
+    </div>
+
+    <h2>Reading the result</h2>
+    <ul>
+      <li><strong>"ND" (not detected) is a statement about a detection limit, not about zero.</strong> Your report should state the reporting limit for each compound. ND at a 2 ppt reporting limit and ND at a 20 ppt reporting limit are very different findings; only the first tells you much against a 4 ppt reference level.</li>
+      <li><strong>Compare compound by compound.</strong> Put each detected result next to its reference level from the table above. A PFOA result and a PFBS result are not interchangeable, and a "total PFAS" sum — if the report offers one — has no standard to compare against.</li>
+      <li><strong>One result is a snapshot.</strong> Groundwater concentrations move with season, pumping, and recharge. A result near a reference level argues for a confirmation sample before it argues for equipment — the same confirm-before-you-buy discipline as everywhere else on this site, with higher stakes on both sides.</li>
+    </ul>
+
+    <h2>Treatment: three mechanisms, and what each asks of you</h2>
+    <p>The EPA identifies three technology families as the best available for removing PFAS from drinking water. Everything sold for home PFAS treatment is one of these three, or a claim looking for a mechanism. We describe how each works and what it demands in maintenance; we do not rate products, because removal performance depends on the specific compounds present, the water chemistry, and how the system is maintained — and because any product's claim is only as good as its independent certification, discussed below.</p>
+    <table>
+      <tr><th>Method</th><th>How it works</th><th>What it asks of you</th></tr>
+      <tr><td><strong>Granular activated carbon (GAC)</strong></td><td>PFAS adsorb onto the surface of activated carbon as water passes through a bed of it. Longer-chain compounds such as PFOA and PFOS are adsorbed more readily than shorter-chain ones, so carbon performance is compound-dependent.</td><td>The bed is a consumable. Capacity exhausts without any change in taste or flow — the water gives no signal — so replacement follows the manufacturer's rated volume and schedule, and verification is by retesting, not by senses.</td></tr>
+      <tr><td><strong>Anion exchange resin</strong></td><td>PFAS in water are mostly negatively charged; a positively charged resin captures them by ion exchange. PFAS-selective resins are often single-use — regenerated off-site or disposed of rather than regenerated with salt like a softener.</td><td>Also a consumable with silent exhaustion. Single-use media raises a disposal question your vendor should answer in writing; regenerable systems raise a brine question instead.</td></tr>
+      <tr><td><strong>Reverse osmosis (RO)</strong></td><td>A membrane with pores fine enough to reject PFAS molecules along with most dissolved solids, typically installed at one drinking-water tap (point of use) rather than for the whole house.</td><td>Treats the drinking and cooking tap, not showers or laundry. Membranes and prefilters are consumables on a schedule, and the system produces a reject stream, so it uses more water than it delivers.</td></tr>
+    </table>
+    <p><strong>Point of use vs whole house.</strong> The health concern with PFAS is primarily ingestion, which is why point-of-use treatment at the kitchen tap is a common and defensible choice: it treats the water that is actually consumed, at a fraction of the media volume. Whole-house treatment treats every gallon including toilet flushes, exhausts media far faster, and is the more demanding commitment. Which is appropriate is a decision to make with your result in hand — and it is exactly the flow-rate and capacity arithmetic this site applies to every treatment choice.</p>
+    <p><strong>Certification is how you check a claim.</strong> Because you cannot taste breakthrough and your home kit cannot measure ppt, the verification chain for a home device is: independent certification to NSF/ANSI Standard 53 (adsorptive and ion-exchange filters) or NSF/ANSI Standard 58 (reverse osmosis) <em>with a specific PFAS reduction claim</em> — historically listed for PFOA and PFOS — plus your own before/after lab samples. A product that says "reduces PFAS" without naming a certification standard and the compounds covered is asking you to take the one thing on faith that this entire site exists to check. Note also what treatment does <em>not</em> do: boiling does not remove PFAS (it concentrates them as water evaporates), and a water softener or a plain sediment or taste-and-odor cartridge is not a PFAS treatment.</p>
+
+    <div class="placeholder">
+      <strong>PLACEHOLDER — to be completed after verification:</strong> specific certified point-of-use and whole-house products, their certification listings, and affiliate links. Nothing here may state a removal percentage, capacity, or price until checked against the manufacturer's and the certifier's own current listings.
+    </div>
+
+    <div class="card">
+      <h2 style="margin-top:0">The short version</h2>
+      <p>PFAS won't announce themselves, and they aren't on a standard panel. If your well is near a known source category — firefighting foam, industry, waste sites — or your state program flags your area, get a dedicated test from a certified lab, follow its sampling protocol to the letter, and read the result compound by compound against the EPA reference levels (4 ppt for PFOA and PFOS), remembering that those levels legally bind public systems, not your well. If treatment is warranted, the working options are activated carbon, anion exchange, and reverse osmosis — all consumable media with silent exhaustion, which makes certification and a before/after retest the whole game. Confirm first, then buy, then verify: the test-first sequence doesn't change just because the contaminant is measured in trillions.</p>
+      <p class="note">This article is educational information, not medical or professional advice. Regulatory details change; consult the US EPA's current PFAS pages and your state health or environmental department for the status that applies to you. See <a href="about.html">About &amp; Disclosure</a>.</p>
+    </div>
+
+    <p class="note">Previous in this series: <a href="article-7.html">How to Collect a Water Sample Correctly</a>. Next in this series: <a href="article-9.html">Well Water Smells Like Rotten Eggs: Causes and Fixes</a>. Start of the series: <a href="article-1.html">How to Read a Well Water Lab Report</a>. Back to the <a href="index.html">Wellwater Guide home page</a>.</p>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p>© Wellwater Guide. Independent guidance for private-well owners. Information on this site is educational and is not a substitute for a certified water test or professional advice. See <a href="about.html">About &amp; Disclosure</a>.</p>
+  </div>
+</footer>
+</body>
+</html>
