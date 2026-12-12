@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wellwater-guide.github.io/wellwater-guide/sitemap.xml
